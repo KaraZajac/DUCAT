@@ -608,6 +608,10 @@ then the introduction naming the rider, then the doorway — 52 seconds from
 claim to a driver who knew who and where. The two-phone version is still owed,
 and is on the field-day list.
 
+## Community
+
+Questions and ideas are welcome in this project's thread in [The Abyss](https://discord.gg/TGh8Ww2acj), my Discord server for cybersecurity, geopolitics, elections and privacy.
+
 ## License
 
 [BSD-3-Clause](LICENSE) — the same license as Monero. Note that §18.7's
